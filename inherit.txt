@@ -1,0 +1,2 @@
+1. It makes it easier to reuse code so we don't have to write something similar all over again. Reduces repetition. 
+2. It helps keep things organized, and same classes can have similar functions but can be customized for their class. 

@@ -1,0 +1,22 @@
+1. Does the change inside increment_int_a change the variable a after the 
+function call?
+No, a does not change. 
+
+2. Does the change inside increment_int_b change the variable b after the 
+function call?
+Yes, the change occurs. This is because b is a dictionary and is passing by reference. 
+
+3. If they differ, answer why? if not why not?
+They differ because b passes by reference and is adding values to a dictionary or list. a, however, tries to pass by value and doesn't work because the only value that's changing is a copy of it named someval. a itself does not change. 
+
+
+
+def increment_int_a(someval):
+   someval += 1
+def increment_int_b(someval):
+   someval['32'] += 1
+def main():
+   a = 32
+   increment_int_a(a)
+   b = {'32':0}
+   increment_int_b(b)
